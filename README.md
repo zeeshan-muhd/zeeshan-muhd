@@ -70,7 +70,7 @@ flowchart LR
 |---|---|---|---|---|
 | ⌚ | **VitaLink** | Galaxy Watch + Android app for research-grade heart data: beat-to-beat intervals, **SDNN / RMSSD**, EDA, SpO2, stress index, session history, CSV export. Two watches can stream to one PC at once. | Kotlin · Wear OS · Samsung Health Sensor SDK | 🟢 In research use |
 | 💓 | **BeatSense** | Beginner-friendly watch + phone capture app for student researchers: continuous capture, motion-artifact filtering, step-by-step guidance. | Kotlin · Wear OS | 🟡 Active |
-| 🤖 | **Stress-Adaptive Cobot** | The FR5 robot slows down or speeds up based on the worker's live stress score, using a stable banded controller with hysteresis. | Python · Fairino SDK | ✅ Paper accepted |
+| 🤖 | **Stress-Adaptive Cobot** | The FR5 robot slows down or speeds up based on the worker's live stress score, using a stable banded controller with hysteresis. | Python · Fairino SDK | ✅ Published (SMA 2026) |
 | ⚙️ | **CARE-Cell** | Two-person assembly cell. The robot delivers parts and **shifts work to a helper** when the main worker is stressed or falling behind, combining camera backlog and physiology. | Python · RealSense · ML | 🔵 Ongoing study |
 | 📖 | **Systematic review** | Closed-loop physiological adaptation in collaborative robots: what has been tried, what works, what's missing. | PRISMA | 🔵 In preparation |
 
@@ -78,8 +78,39 @@ flowchart LR
 
 ## 📄 Publications
 
-- **Z. Muhammad**, H.-G. Jo. *Smartwatch HRV and EDA-driven speed adaptation of a collaborative robot.* Korean Smart Media Society (한국스마트미디어학회) Fall Conference, 2026. — *accepted, presented*
-- **Z. Muhammad**, H.-G. Jo. *Systematic review on closed-loop physiological adaptation in collaborative robots.* — *in preparation*
+**Stress-Aware Speed Adaptation of a Collaborative Robot Using Smartwatch HRV and EDA**
+**Zeeshan Muhammad**, Han-Gue Jo\*
+*Proceedings of the 2026 Korean Smart Media Society Fall Conference (2026 한국스마트미디어학회 추계학술대회)*
+
+![Venue](https://img.shields.io/badge/SMA-Fall%202026-2c5364?style=flat-square) ![Type](https://img.shields.io/badge/type-conference%20paper-555?style=flat-square) ![Robot](https://img.shields.io/badge/robot-Fairino%20FR5-FF6F00?style=flat-square) ![Watch](https://img.shields.io/badge/wearable-Galaxy%20Watch%208-1428A0?style=flat-square)
+
+<details>
+<summary><b>Summary</b></summary>
+
+A closed-loop system that sets the speed of a Fairino FR5 collaborative robot from the operator's stress, measured with a consumer smartwatch.
+- **Sensing:** Galaxy Watch 8 streams heart-beat intervals and EDA to a phone.
+- **Stress score:** RMSSD drop and EDA rise, each compared with the person's own rolling baseline.
+- **Control:** a four-band controller (Calm, Intermediate, High, Critical) with hysteresis and debounce, applied only between robot motion cycles, so speed never jitters.
+- **Result:** on real hardware, robot speed followed the operator from calm to fatigued correctly and without oscillation.
+
+</details>
+
+<details>
+<summary><b>Cite (BibTeX)</b></summary>
+
+```bibtex
+@inproceedings{muhammad2026stressaware,
+  title     = {Stress-Aware Speed Adaptation of a Collaborative Robot Using Smartwatch HRV and EDA},
+  author    = {Muhammad, Zeeshan and Jo, Han-Gue},
+  booktitle = {Proceedings of the Korean Smart Media Society Fall Conference},
+  year      = {2026}
+}
+```
+
+</details>
+
+**In preparation**
+- **Z. Muhammad**, H.-G. Jo. *Systematic review on closed-loop physiological adaptation in collaborative robots.*
 
 ---
 
