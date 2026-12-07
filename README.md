@@ -13,7 +13,7 @@ My background is in **computer vision**, and my current research brings AI into 
 
 ## 🧭 Focus areas
 
-<img src="assets/focus.svg" width="100%" alt="Focus areas: computer vision and medical imaging, digital health and wearables, robotics and human-robot interaction, LLMs and healthcare AI"/>
+<img src="assets/focus-areas.svg" width="100%" alt="Focus areas: computer vision and medical imaging, digital health and wearables, robotics and human-robot interaction, LLMs and healthcare AI"/>
 
 ## ⚙️ How I work
 

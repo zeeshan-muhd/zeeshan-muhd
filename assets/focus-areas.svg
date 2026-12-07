@@ -33,7 +33,7 @@
   </g>
 
   <!-- Card 2: Health -->
-  <g class="card c2" transform="translate(305,0)">
+  <g transform="translate(305,0)"><g class="card c2">
     <rect x="0" y="0" width="285" height="330" rx="16" fill="url(#card)" stroke="#2b5563"/>
     <rect x="0" y="0" width="285" height="5" fill="#63b3ed" clip-path="url(#cc)"/>
     <g transform="translate(28,34)">
@@ -46,10 +46,10 @@
     <text x="28" y="216" class="f d">processing and health apps</text>
     <text x="28" y="238" class="f d">that collect research data.</text>
     <text x="28" y="298" class="f k" style="fill:#63b3ed">WEAR OS · HRV · EDA · IOMT</text>
-  </g>
+  </g></g>
 
   <!-- Card 3: Robotics -->
-  <g class="card c3" transform="translate(610,0)">
+  <g transform="translate(610,0)"><g class="card c3">
     <rect x="0" y="0" width="285" height="330" rx="16" fill="url(#card)" stroke="#2b5563"/>
     <rect x="0" y="0" width="285" height="5" fill="#f6ad55" clip-path="url(#cc)"/>
     <g transform="translate(28,34)">
@@ -62,10 +62,10 @@
     <text x="28" y="216" class="f d">to people; task allocation</text>
     <text x="28" y="238" class="f d">and vision-guided handling.</text>
     <text x="28" y="298" class="f k" style="fill:#f6ad55">FAIRINO FR5 · REALSENSE</text>
-  </g>
+  </g></g>
 
   <!-- Card 4: LLMs -->
-  <g class="card c4" transform="translate(915,0)">
+  <g transform="translate(915,0)"><g class="card c4">
     <rect x="0" y="0" width="285" height="330" rx="16" fill="url(#card)" stroke="#2b5563"/>
     <rect x="0" y="0" width="285" height="5" fill="#b794f4" clip-path="url(#cc)"/>
     <g transform="translate(28,34)">
@@ -78,5 +78,5 @@
     <text x="28" y="216" class="f d">clinical use, and bringing</text>
     <text x="28" y="238" class="f d">LLMs into real systems.</text>
     <text x="28" y="298" class="f k" style="fill:#b794f4">HUGGING FACE · EVALUATION</text>
-  </g>
+  </g></g>
 </svg>
