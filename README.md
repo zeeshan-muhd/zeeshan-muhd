@@ -83,15 +83,11 @@ A Fairino FR5 robot adjusts its speed to the operator's stress, read from a Gala
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile-summary-card-output/github_dark/3-stats.svg"/>
-  <img src="profile-summary-card-output/github/3-stats.svg" width="32%" alt="GitHub stats"/>
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile-summary-card-output/github_dark/2-most-commit-language.svg"/>
-  <img src="profile-summary-card-output/github/2-most-commit-language.svg" width="32%" alt="Most used languages"/>
+  <img src="profile-summary-card-output/github/3-stats.svg" width="49%" alt="GitHub stats"/>
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile-summary-card-output/github_dark/4-productive-time.svg"/>
-  <img src="profile-summary-card-output/github/4-productive-time.svg" width="32%" alt="Most productive time"/>
+  <img src="profile-summary-card-output/github/4-productive-time.svg" width="49%" alt="Most productive time"/>
 </picture>
 
 <picture>
