@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="190" viewBox="0 0 1200 190" role="img" aria-label="How I work: data, model, system, evaluation, publication">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0d1f27"/><stop offset="1" stop-color="#16323d"/>
+    </linearGradient>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#4fd1c5"/>
+    </marker>
+    <style>
+      .f{font-family:'Segoe UI',Inter,'Helvetica Neue',Arial,sans-serif}
+      .n{font-size:13px;font-weight:700;fill:#4fd1c5;letter-spacing:1px}
+      .t{font-size:19px;font-weight:700;fill:#fff}
+      .d{font-size:13.5px;fill:#a9c8d3}
+      .ln{stroke:#4fd1c5;stroke-width:2;stroke-dasharray:6 6;animation:m 1.2s linear infinite}
+      @keyframes m{to{stroke-dashoffset:-12}}
+    </style>
+  </defs>
+  <rect width="1200" height="190" rx="16" fill="url(#bg)" stroke="#2b5563"/>
+  <g class="f">
+    <g transform="translate(40,40)">
+      <circle cx="22" cy="22" r="22" fill="#4fd1c5" fill-opacity=".14" stroke="#4fd1c5"/><text x="22" y="27" text-anchor="middle" class="n">01</text>
+      <text x="0" y="78" class="t">Data</text><text x="0" y="100" class="d">Sensors, images,</text><text x="0" y="118" class="d">public datasets</text>
+    </g>
+    <line class="ln" x1="200" y1="62" x2="262" y2="62" marker-end="url(#arr)"/>
+    <g transform="translate(272,40)">
+      <circle cx="22" cy="22" r="22" fill="#4fd1c5" fill-opacity=".14" stroke="#4fd1c5"/><text x="22" y="27" text-anchor="middle" class="n">02</text>
+      <text x="0" y="78" class="t">Model</text><text x="0" y="100" class="d">Signal processing,</text><text x="0" y="118" class="d">deep learning on GPUs</text>
+    </g>
+    <line class="ln" x1="432" y1="62" x2="494" y2="62" marker-end="url(#arr)"/>
+    <g transform="translate(504,40)">
+      <circle cx="22" cy="22" r="22" fill="#4fd1c5" fill-opacity=".14" stroke="#4fd1c5"/><text x="22" y="27" text-anchor="middle" class="n">03</text>
+      <text x="0" y="78" class="t">System</text><text x="0" y="100" class="d">Mobile &amp; wearable apps,</text><text x="0" y="118" class="d">robots, live pipelines</text>
+    </g>
+    <line class="ln" x1="690" y1="62" x2="752" y2="62" marker-end="url(#arr)"/>
+    <g transform="translate(762,40)">
+      <circle cx="22" cy="22" r="22" fill="#4fd1c5" fill-opacity=".14" stroke="#4fd1c5"/><text x="22" y="27" text-anchor="middle" class="n">04</text>
+      <text x="0" y="78" class="t">Evaluation</text><text x="0" y="100" class="d">Studies with people,</text><text x="0" y="118" class="d">unseen-subject tests</text>
+    </g>
+    <line class="ln" x1="932" y1="62" x2="994" y2="62" marker-end="url(#arr)"/>
+    <g transform="translate(1004,40)">
+      <circle cx="22" cy="22" r="22" fill="#4fd1c5" fill-opacity=".14" stroke="#4fd1c5"/><text x="22" y="27" text-anchor="middle" class="n">05</text>
+      <text x="0" y="78" class="t">Publication</text><text x="0" y="100" class="d">Papers, reviews,</text><text x="0" y="118" class="d">open code</text>
+    </g>
+  </g>
+</svg>

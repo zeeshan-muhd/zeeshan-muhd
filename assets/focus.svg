@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-label="Research focus: computer vision and medical imaging, digital health and wearables, robotics and human-robot interaction, LLMs for healthcare">
+  <defs>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#16323d"/><stop offset="1" stop-color="#0d1f27"/>
+    </linearGradient>
+    <clipPath id="cc"><rect width="285" height="330" rx="16"/></clipPath>
+    <style>
+      .f{font-family:'Segoe UI',Inter,'Helvetica Neue',Arial,sans-serif}
+      .t{font-size:19.5px;font-weight:700;fill:#fff}
+      .d{font-size:15px;fill:#a9c8d3}
+      .k{font-size:12.5px;font-weight:600;fill:#4fd1c5;letter-spacing:.6px}
+      .ic{fill:none;stroke:#4fd1c5;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+      .card{animation:rise .9s ease-out both}
+      .c2{animation-delay:.15s}.c3{animation-delay:.3s}.c4{animation-delay:.45s}
+      @keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+    </style>
+  </defs>
+
+  <!-- Card 1: Vision -->
+  <g class="card">
+    <rect x="0" y="0" width="285" height="330" rx="16" fill="url(#card)" stroke="#2b5563"/>
+    <rect x="0" y="0" width="285" height="5" fill="#4fd1c5" clip-path="url(#cc)"/>
+    <g transform="translate(28,34)">
+      <circle cx="26" cy="26" r="26" fill="#4fd1c5" fill-opacity=".12"/>
+      <path class="ic" d="M8 26 C14 15 38 15 44 26 C38 37 14 37 8 26 Z"/><circle class="ic" cx="26" cy="26" r="6"/>
+    </g>
+    <text x="28" y="130" class="f t">Computer Vision</text>
+    <text x="28" y="156" class="f t">&amp; Medical Imaging</text>
+    <text x="28" y="194" class="f d">Detection, segmentation and</text>
+    <text x="28" y="216" class="f d">classification; robot perception</text>
+    <text x="28" y="238" class="f d">with depth cameras.</text>
+    <text x="28" y="298" class="f k">YOLO · OPENCV · MONAI</text>
+  </g>
+
+  <!-- Card 2: Health -->
+  <g class="card c2" transform="translate(305,0)">
+    <rect x="0" y="0" width="285" height="330" rx="16" fill="url(#card)" stroke="#2b5563"/>
+    <rect x="0" y="0" width="285" height="5" fill="#63b3ed" clip-path="url(#cc)"/>
+    <g transform="translate(28,34)">
+      <circle cx="26" cy="26" r="26" fill="#63b3ed" fill-opacity=".12"/>
+      <path class="ic" style="stroke:#63b3ed" d="M6 28 H17 l4 -9 l6 18 l5 -13 l3 4 H46"/>
+    </g>
+    <text x="28" y="130" class="f t">Digital Health</text>
+    <text x="28" y="156" class="f t">&amp; Wearables</text>
+    <text x="28" y="194" class="f d">Smartwatch sensing, biosignal</text>
+    <text x="28" y="216" class="f d">processing and health apps</text>
+    <text x="28" y="238" class="f d">that collect research data.</text>
+    <text x="28" y="298" class="f k" style="fill:#63b3ed">WEAR OS · HRV · EDA · IOMT</text>
+  </g>
+
+  <!-- Card 3: Robotics -->
+  <g class="card c3" transform="translate(610,0)">
+    <rect x="0" y="0" width="285" height="330" rx="16" fill="url(#card)" stroke="#2b5563"/>
+    <rect x="0" y="0" width="285" height="5" fill="#f6ad55" clip-path="url(#cc)"/>
+    <g transform="translate(28,34)">
+      <circle cx="26" cy="26" r="26" fill="#f6ad55" fill-opacity=".12"/>
+      <path class="ic" style="stroke:#f6ad55" d="M12 42 H32 M18 42 V34 L26 20 L38 14 M38 14 l4 6 M38 14 l6 -2"/><circle class="ic" style="stroke:#f6ad55" cx="26" cy="20" r="3"/>
+    </g>
+    <text x="28" y="130" class="f t">Robotics &amp;</text>
+    <text x="28" y="156" class="f t">Human-Robot Interaction</text>
+    <text x="28" y="194" class="f d">Collaborative robots that adapt</text>
+    <text x="28" y="216" class="f d">to people; task allocation</text>
+    <text x="28" y="238" class="f d">and vision-guided handling.</text>
+    <text x="28" y="298" class="f k" style="fill:#f6ad55">FAIRINO FR5 · REALSENSE</text>
+  </g>
+
+  <!-- Card 4: LLMs -->
+  <g class="card c4" transform="translate(915,0)">
+    <rect x="0" y="0" width="285" height="330" rx="16" fill="url(#card)" stroke="#2b5563"/>
+    <rect x="0" y="0" width="285" height="5" fill="#b794f4" clip-path="url(#cc)"/>
+    <g transform="translate(28,34)">
+      <circle cx="26" cy="26" r="26" fill="#b794f4" fill-opacity=".12"/>
+      <path class="ic" style="stroke:#b794f4" d="M10 16 H42 V34 H24 L16 41 V34 H10 Z"/><path class="ic" style="stroke:#b794f4" d="M17 23 H35 M17 28 H29"/>
+    </g>
+    <text x="28" y="130" class="f t">LLMs &amp;</text>
+    <text x="28" y="156" class="f t">Healthcare AI</text>
+    <text x="28" y="194" class="f d">Evaluating language models for</text>
+    <text x="28" y="216" class="f d">clinical use, and bringing</text>
+    <text x="28" y="238" class="f d">LLMs into real systems.</text>
+    <text x="28" y="298" class="f k" style="fill:#b794f4">HUGGING FACE · EVALUATION</text>
+  </g>
+</svg>
