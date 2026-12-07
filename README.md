@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Zeeshan%20Muhammad&fontSize=46&fontColor=ffffff&fontAlignY=35&desc=AI%20Researcher%20%26%20Engineer%20%E2%80%A2%20Vision%20%E2%80%A2%20Health%20%E2%80%A2%20Robotics%20%E2%80%A2%20LLMs&descSize=17&descAlignY=57" width="100%" alt="Zeeshan Muhammad"/>
+<img src="assets/header.svg" width="100%" alt="Zeeshan Muhammad, AI Researcher and Engineer"/>
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=3200&pause=900&color=2C5364&center=true&vCenter=true&width=640&lines=I+turn+signals%2C+images+and+text+into+working+AI+systems;Computer+Vision+%E2%80%A2+Medical+Imaging+%E2%80%A2+Wearable+Health;Human-Robot+Collaboration+%E2%80%A2+LLMs+for+Healthcare;From+dataset+%E2%86%92+model+%E2%86%92+app+%E2%86%92+robot" alt="Typing intro"/></a>
 
@@ -159,12 +159,30 @@ flowchart LR
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=zeeshan-muhd&show_icons=true&hide_border=true&theme=transparent&title_color=2c5364&icon_color=2c5364&include_all_commits=true&count_private=true" alt="GitHub stats"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zeeshan-muhd&layout=compact&hide_border=true&theme=transparent&title_color=2c5364" alt="Top languages"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile-summary-card-output/github_dark/0-profile-details.svg"/>
+  <img src="profile-summary-card-output/github/0-profile-details.svg" width="95%" alt="Profile details"/>
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile-summary-card-output/github_dark/3-stats.svg"/>
+  <img src="profile-summary-card-output/github/3-stats.svg" height="170" alt="GitHub stats"/>
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile-summary-card-output/github_dark/1-repos-per-language.svg"/>
+  <img src="profile-summary-card-output/github/1-repos-per-language.svg" height="170" alt="Repos per language"/>
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile-summary-card-output/github_dark/4-productive-time.svg"/>
+  <img src="profile-summary-card-output/github/4-productive-time.svg" height="170" alt="Most productive time"/>
+</picture>
 
 <img src="https://streak-stats.demolab.com?user=zeeshan-muhd&hide_border=true&theme=transparent&ring=2c5364&fire=2c5364&currStreakLabel=2c5364" alt="GitHub streak" height="165"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=zeeshan-muhd&bg_color=00000000&color=2c5364&line=2c5364&point=203a43&area=true&hide_border=true" width="95%" alt="Contribution graph"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zeeshan-muhd/zeeshan-muhd/output/github-snake-dark.svg"/>
+  <img src="https://raw.githubusercontent.com/zeeshan-muhd/zeeshan-muhd/output/github-snake.svg" width="95%" alt="Contribution animation"/>
+</picture>
 
 </div>
 
@@ -175,6 +193,6 @@ flowchart LR
 **Let's build something that helps people.**
 📫 [muhammadzeeshan@kunsan.ac.kr](mailto:muhammadzeeshan@kunsan.ac.kr) · 🏫 [AI Convergence Lab](https://ai-convergence-lab.github.io/)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=90&section=footer" width="100%" alt=""/>
+<img src="assets/footer.svg" width="100%" alt=""/>
 
 </div>
